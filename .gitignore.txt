@@ -1,0 +1,12 @@
+Plaintext
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+Build/
+
+*.sln
+*.suo
+*.opensdf
+*.sdf
